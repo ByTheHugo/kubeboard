@@ -23,7 +23,7 @@ pyasn1_modules==0.4.2
 pydantic==2.14.4
 pydantic_core==2.50.5
 python-dateutil==4.0.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 PyYAML==6.0.5
 referencing==0.37.0
 requests==2.34.2
