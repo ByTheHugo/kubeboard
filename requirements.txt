@@ -1,5 +1,5 @@
 annotated-types==0.9.0
-attrs==26.1.0
+attrs==26.2.0
 beautifulsoup4==4.15.0
 blinker==1.9.0
 cachetools==8.0.5
